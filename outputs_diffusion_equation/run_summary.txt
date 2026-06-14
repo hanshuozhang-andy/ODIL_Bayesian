@@ -1,0 +1,22 @@
+B-ODIL Section 3.3 diffusion equation reproduction
+  nx=16, nt=64, dimension=1024, residuals=1008
+  L=1.0, T=1.0, D=0.1, dt_mode=paper, dx=0.0625, dt=0.015625
+  ND=200, sigma=0.1, beta=10000.0
+  obs_mode=grid, include_initial_data=False, seed=0
+  map_method=exact, nll=9.74010134e+01
+
+Pointwise 5%-95% interval is computed as MAP ± 1.64485*sqrt(diag(covariance)).
+For this linear-Gaussian diffusion example, the Laplace covariance is the exact posterior covariance.
+
+Diagnostics:
+  rmse_full=2.69332119e-01
+  rmse_t0=2.10270109e+00
+  rmse_final=1.14241652e-02
+  mean_90_width_full=7.58752991e-01
+  mean_90_width_t0=3.90769526e+01
+  mean_90_width_final=3.06753292e-02
+  coverage_90_full=9.89257812e-01
+  coverage_90_t0=8.12500000e-01
+  coverage_90_final=1.00000000e+00
+  sd_max=3.77808158e+01
+  sd_min=8.95262840e-03

@@ -1,0 +1,10 @@
+B-ODIL Section 3.2 beta misspecification reproduction
+nonlinear data: x0=2.0, v0=0.0, m=15.0, k1=1.0, k2=2.0
+data points: 200 (160 train, 40 validation), sigma=0.4
+linear inference theta=omega^2: 0.5
+beta scale: paper, validation mode: full, final fit: all
+selected beta*: 6.3095734
+validation log-likelihood at beta*: -19.47957135
+effective beta used in residual precision: 403.8127
+figure: outputs_section32_beta/section32_beta_misspecification.png
+csv: outputs_section32_beta/beta_scan.csv
